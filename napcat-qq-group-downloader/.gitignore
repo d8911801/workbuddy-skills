@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+download_state.json
+qq_download_*.log
+last_run_*.txt
