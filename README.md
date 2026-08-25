@@ -4,6 +4,10 @@ Shared WorkBuddy skills for cross-agent use.
 
 ## Available Skills
 
+### 書稿引文與腳註綜合核查
+
+用於搜尋書稿傳世文獻引文來源，核對原文、篇章、版本與頁碼，並依指定格式撰寫完整腳註；同時區分出土文獻與傳世文獻，避免誤把上博楚簡文本當作漢籍來源。安裝時，將此資料夾放入 `~/.codex/skills/書稿引文與腳註綜合核查/`。
+
 ### academic-manuscript-collaboration-workflow
 
 Academic manuscript collaboration workflow for Word review drafts, tracked revisions, comment replies, source-based scholarly revision, and protecting user edits. Place the folder into `~/.codex/skills/academic-manuscript-collaboration-workflow/` to install.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "書稿引文與腳註綜合核查"
+  short_description: "搜尋引文來源、核對版本頁碼並撰寫完整腳註"
+  default_prompt: "使用「書稿引文與腳註綜合核查」搜尋這份書稿的引文來源，核對版本與頁碼，並依指定格式撰寫完整腳註。"
