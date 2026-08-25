@@ -2,8 +2,8 @@
 
 ## Repo and source roots
 
-- Repo: `C:\Users\d8911801\Documents\多 Agent工作流\codex-multi-agent-workflow`
-- Source root: `C:\Users\d8911801\WPSDrive\646045039_2\WPS云盘\電子書（gp22）\6.出土文獻\思想學術\書籍`
+- Repo: `<USER_HOME>\Documents\多 Agent工作流\codex-multi-agent-workflow`
+- Source root: `<LOCAL_BOOK_ROOT>\6.出土文獻\思想學術\書籍`
 
 ## Useful scripts
 

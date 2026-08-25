@@ -1,0 +1,4 @@
+interface:
+  display_name: "問題研究表撰寫"
+  short_description: "學術問題研究表製作、來源核對與 Word 追蹤修訂流程"
+  default_prompt: "使用 $problem-research-table-writing 製作一份來源可核對、摘要分層清楚的問題研究表。"
