@@ -1,0 +1,4 @@
+interface:
+  display_name: "年鉴正文文献著录格式加工与验收"
+  short_description: "逐年加工正文文献著录、保留修订，并按安全规则验收归档"
+  default_prompt: "按年鉴模板加工指定年份的正文文献著录，并依独立窗口交派与验收流程执行。"

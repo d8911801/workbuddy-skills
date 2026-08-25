@@ -25,7 +25,7 @@ agent_created: true
 
 ## 核心路徑
 
-- **WPS 參考文獻根目錄**: `C:\Users\d8911\WPSDrive\646045039\WPS云盘\研究\1.主題研究\上博楚簡禮記類文獻思想研究\參考文獻`
+- **WPS 參考文獻根目錄**: `%USERPROFILE%\WPSDrive\646045039\WPS云盘\研究\1.主題研究\上博楚簡禮記類文獻思想研究\參考文獻`
 - **Google Drive 目標**: `G:\我的云端硬盘\研究\1.主題研究\上博楚簡儒家文獻思想研究\參考文獻`
 
 ## 工作流程
@@ -117,7 +117,7 @@ agent_created: true
 
 1. **執行同步指令**（使用 PowerShell）：
    ```powershell
-   robocopy "C:\Users\d8911\WPSDrive\646045039\WPS云盘\研究\1.主題研究\上博楚簡禮記類文獻思想研究\參考文獻" "G:\我的云端硬盘\研究\1.主題研究\上博楚簡儒家文獻思想研究\參考文獻" /E /XO /XN /XC /NDL /NJH /NJS
+   robocopy "%USERPROFILE%\WPSDrive\646045039\WPS云盘\研究\1.主題研究\上博楚簡禮記類文獻思想研究\參考文獻" "G:\我的云端硬盘\研究\1.主題研究\上博楚簡儒家文獻思想研究\參考文獻" /E /XO /XN /XC /NDL /NJH /NJS
    ```
 2. **驗證同步結果**：檢查 robocopy 回傳碼（0-7 為成功，8+ 為有錯誤）
 3. **回傳碼說明**：

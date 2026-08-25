@@ -5,13 +5,13 @@ Use this reference for `.docx` review drafts, tracked revisions, and comment han
 When tracked revisions or footnotes must be generated from Markdown or from an old/new draft comparison tied to an existing Word file, prefer the local AI Revision Merger:
 
 ```text
-C:\Users\d8911801\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger\
+%USERPROFILE%\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger\
 ```
 
 Use these CLI patterns before any comment-reply pass:
 
 ```powershell
-cd C:\Users\d8911801\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger
+cd %USERPROFILE%\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger
 python main.py --cli -m "C:\path\revised.md" --output "C:\path\output.docx"
 python main.py --cli -m "C:\path\revised_with_insdel.md" --output "C:\path\tracked_revision.docx"
 python main.py --cli -o "C:\path\old.docx" -m "C:\path\revised.md"
@@ -20,8 +20,8 @@ python main.py --cli -o "C:\path\old.docx" -m "C:\path\revised.md"
 For cloud-Qwen pure-text revision workflows that only need an independent section-level tracked draft, a lighter local alternative is:
 
 ```powershell
-python C:\Users\d8911801\.workbuddy\skills\md2docx\scripts\diff_to_tracked.py "C:\path\orig.txt" "C:\path\polished.txt" -o "C:\path\tracked.md"
-python C:\Users\d8911801\.workbuddy\skills\md2docx\scripts\convert_tracked.py "C:\path\tracked.md" --output "C:\path\tracked.docx" --author "Codex" --del-author "Codex"
+python %USERPROFILE%\.workbuddy\skills\md2docx\scripts\diff_to_tracked.py "C:\path\orig.txt" "C:\path\polished.txt" -o "C:\path\tracked.md"
+python %USERPROFILE%\.workbuddy\skills\md2docx\scripts\convert_tracked.py "C:\path\tracked.md" --output "C:\path\tracked.docx" --author "Codex" --del-author "Codex"
 ```
 
 Use that `md2docx` route only when:
@@ -32,9 +32,9 @@ Use that `md2docx` route only when:
 
 ## Verification route on this machine
 
-Do not use LibreOffice / `soffice` as the default render path for this workflow on this computer. The stable verification route is:
+LibreOffice / `soffice` is not permitted in this workflow. Do not start it for rendering, conversion, repair, or as a fallback. The stable verification route is:
 
-1. Open the `.docx` through Word's object model.
+1. Open the `.docx` through Word's object model in the background (`Visible = false`, `DisplayAlerts = 0`).
 2. Export PDF from Word, normally via `ExportAsFixedFormat`.
 3. Convert the PDF to PNG with Poppler `pdftoppm` for visual QA.
 4. Verify comments, footnotes, reply authors, and tracked revisions through Word's object model or OOXML structure, not through PDF rendering.
@@ -44,6 +44,7 @@ Rationale:
 - Word export matches the user's actual reading environment more closely than LibreOffice.
 - Poppler page images are sufficient for layout review once the PDF comes from Word.
 - Comments and review metadata are structural features; PDF output is only secondary evidence for them.
+- If Word export fails, report the limitation and keep only the structural checks that succeeded. Do not attempt LibreOffice, and always close any Word object in cleanup so no window or dialog remains for the user.
 
 ## Preferred Strategy
 

@@ -48,3 +48,11 @@ Use for Windows-native OCR, split, verify, and archive work on Chinese PDF books
 
 用於起草、改寫或壓縮中文學術書稿中的研究史段落，並讓研究史服務正文與結論。Place the folder into `~/.codex/skills/研究史寫作/` to install.
 
+## Local Codex Skill Sync
+
+This branch synchronizes the user's 15 custom local Codex skills into this shared repository. The six preinstalled `.system` skills are intentionally excluded because they are supplied by Codex itself.
+
+The synchronized copy is portable: personal Windows absolute paths are represented with `%USERPROFILE%`, and nested `.git` directories or local credentials are not included. Install any skill by copying its folder into `~/.codex/skills/`.
+
+See [SKILL_INVENTORY.md](SKILL_INVENTORY.md) for the local/cloud inventory and sync boundary.
+
