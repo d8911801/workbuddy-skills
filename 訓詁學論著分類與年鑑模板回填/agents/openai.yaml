@@ -1,0 +1,7 @@
+interface:
+  display_name: "訓詁學論著分類與年鑑模板回填"
+  short_description: "依 43 槽規則生成訓詁學文獻的人工覆核下拉表。"
+  default_prompt: "Use $訓詁學論著分類與年鑑模板回填 to classify pre-2000 訓詁學條目並產生可人工覆核的下拉表。"
+
+policy:
+  allow_implicit_invocation: true

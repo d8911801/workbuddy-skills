@@ -1,0 +1,21 @@
+# Local machine and Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local authentication state
+.env
+.env.*
+!.env.example
+storage_state.json
+*.cookie
+*.cookies
+
+# Nested repositories and editor state
+.git/
+.idea/
+.vscode/

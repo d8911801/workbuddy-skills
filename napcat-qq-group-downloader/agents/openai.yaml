@@ -1,0 +1,4 @@
+interface:
+  display_name: "QQ群文件下載與分類"
+  short_description: "透過 NapCat 穩定下載、斷點續傳並分類 QQ 群文件"
+  default_prompt: "使用 $napcat-qq-group-downloader 處理 QQ 群文件下載、斷點續傳、錯誤恢復與電子書分類。"
