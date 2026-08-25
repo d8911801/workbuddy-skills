@@ -1,0 +1,4 @@
+interface:
+  display_name: "上博楚簡儒家思想知識庫"
+  short_description: "上博楚簡儒家思想知識庫的本機證據、卡片與學術驗收規則"
+  default_prompt: "Use $shangbo-chu-slips-knowledge-base for this local Shangbo Chu-slip knowledge-base task."

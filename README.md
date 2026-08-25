@@ -1,6 +1,14 @@
 # WorkBuddy Skills
 
-Shared WorkBuddy skills for cross-agent use.
+Shared WorkBuddy/Codex skills for cross-agent use.
+
+## Install
+
+Copy the selected skill folder into `~/.codex/skills/` on the target computer, then restart the Agent. Keep each skill in its own folder; do not copy the repository's catalog files into the skills directory.
+
+The current local-to-cloud inventory, source mapping, and portability boundary are documented in [SKILLS_CATALOG.md](SKILLS_CATALOG.md).
+
+The synchronized copies use portable placeholders such as `<USER_HOME>` and `<LOCAL_RESEARCH_ROOT>` where the source skill referred to one computer's private path. Replace those placeholders locally when a workflow genuinely needs a machine-specific directory.
 
 ## Available Skills
 

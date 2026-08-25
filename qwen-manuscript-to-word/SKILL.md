@@ -67,7 +67,7 @@ Use this when the user only wants a clean Word file.
 2. Run the local AI Revision Merger:
 
 ```powershell
-cd C:\Users\d8911801\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger
+cd <USER_HOME>\WorkBuddy\2026-06-15-14-48-44\ai_revision_merger
 python main.py --cli -m "C:\path\input.md" --output "C:\path\output.docx"
 ```
 
@@ -84,13 +84,13 @@ Use this when the user wants a reviewable tracked file for the section, but the 
 3. Run the local diff step:
 
 ```powershell
-python C:\Users\d8911801\.workbuddy\skills\md2docx\scripts\diff_to_tracked.py "C:\path\orig.txt" "C:\path\polished.txt" -o "C:\path\tracked.md"
+python <USER_HOME>\.workbuddy\skills\md2docx\scripts\diff_to_tracked.py "C:\path\orig.txt" "C:\path\polished.txt" -o "C:\path\tracked.md"
 ```
 
 4. Convert the generated tracked Markdown into Word tracked revisions:
 
 ```powershell
-python C:\Users\d8911801\.workbuddy\skills\md2docx\scripts\convert_tracked.py "C:\path\tracked.md" --output "C:\path\tracked.docx" --author "Codex" --del-author "Codex"
+python <USER_HOME>\.workbuddy\skills\md2docx\scripts\convert_tracked.py "C:\path\tracked.md" --output "C:\path\tracked.docx" --author "Codex" --del-author "Codex"
 ```
 
 5. Use this route only for independent Qwen section drafts. If the task instead requires preserving an existing Word file's review state or doing Word Compare directly against an original `.docx`, switch to `academic-manuscript-collaboration-workflow`.
@@ -118,7 +118,7 @@ After conversion:
 - If none is given for this project, use:
 
 ```text
-C:\Users\d8911801\Desktop\千問潤稿獨立Word寫作
+<USER_HOME>\Desktop\千問潤稿獨立Word寫作
 ```
 
 - Save as a new filename and never overwrite the original source file.
